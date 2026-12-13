@@ -123,6 +123,10 @@ LICENSE                              MIT
 - [frontier-agent-playbook](https://github.com/45ck/frontier-agent-playbook) - Shared doctrine for frontier-capability prior, agentic thinking, anti-fallback checks, and LLM-first architecture
 - [repo-branding-skill](https://github.com/45ck/repo-branding-skill) - Repository branding, banner generation, and README/social preview asset creation
 
+## Author
+
+Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_medium=readme&utm_campaign=fagan-inspection-skill), an independent software developer in Newcastle, Australia. I help people finish and ship software they've already started, including apps built with AI tools.
+
 ## License
 
 [MIT](LICENSE)
